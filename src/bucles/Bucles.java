@@ -24,7 +24,18 @@ public class Bucles {
 	 */
 	public static void imprimirLinea(int longitud) {
 		System.out.println("Se imprime una línea de longitud "+longitud);
-		
+		for(int i=0;i<longitud;i++) {
+			System.out.print("*");
+		}
+	}
+	
+	/**
+	 * Igual que imprimirLinea, pero con la estructura *#*#*#
+	 * 
+	 * @param longitud
+	 */
+	public static void imprimirOtroTipoDeLinea(int longitud) {
+		System.out.println("Se imprime una línea de longitud "+longitud);
 	}
 
 }
