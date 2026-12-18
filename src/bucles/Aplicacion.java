@@ -19,7 +19,7 @@ public class Aplicacion {
 		
 		System.out.println("Introduce un número para asignar a longitud:");
 		int longitud=s.nextInt();
-		Bucles.imprimirOtroTipoDeLinea(longitud);
+		Bucles.imprimirOtroTipoDeLineaMas(longitud);
 
 		
 	}

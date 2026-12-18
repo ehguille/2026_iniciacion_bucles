@@ -31,7 +31,6 @@ public class Bucles {
 	
 	/**
 	 * Igual que imprimirLinea, pero con la estructura *#*#*#
-	 * 
 	 * @param longitud
 	 */
 	public static void imprimirOtroTipoDeLinea(int longitud) {
@@ -41,6 +40,17 @@ public class Bucles {
 				System.out.print('*');
 			else
 				System.out.print('#');
+		}
+	}
+	
+	/**
+	 * Igual que el anterior, pero con patrón *#@
+	 * @param longitud
+	 */
+	public static void imprimirOtroTipoDeLineaMas(int longitud) {
+		for(int i=0;i<longitud;i++) {
+			//MAL
+
 		}
 	}
 
