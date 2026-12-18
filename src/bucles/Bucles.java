@@ -36,6 +36,12 @@ public class Bucles {
 	 */
 	public static void imprimirOtroTipoDeLinea(int longitud) {
 		System.out.println("Se imprime una línea de longitud "+longitud);
+		for(int i=0;i<longitud;i++) {
+			if(i%2==0)
+				System.out.print('*');
+			else
+				System.out.print('#');
+		}
 	}
 
 }
