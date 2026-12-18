@@ -1,12 +1,25 @@
 package bucles;
 
+import java.util.Scanner;
+
 public class Aplicacion {
 	
 	public Aplicacion()  {
 
-		for(int i=1;i<=5;i++) {
+		Scanner s=new Scanner(System.in);
+	
+
+		/*for(int i=1;i<=5;i++) {
 				System.out.println(i);
 		}
+		
+		System.out.println("Introduce un número para multiplicar:");
+		int numero=s.nextInt();
+		Bucles.tablaMultiplicar(numero);*/
+		
+		System.out.println("Introduce un número para asignar a longitud:");
+		int longitud=s.nextInt();
+		Bucles.imprimirLinea(longitud);
 
 		
 	}

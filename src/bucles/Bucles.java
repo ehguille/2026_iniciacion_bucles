@@ -9,8 +9,22 @@ public class Bucles {
 	 * Nota: el número debe pedirse desde la clase
 	 * Aplicacion.
 	 */
-	public static void tablaMultiplicar(int x) {
-	//	for(....)
+	public static void tablaMultiplicar(int numero) {
+		System.out.println("Se va a multiplicar el número "+numero);
+		//aquí iría el int i=1
+		for(int i=1;i<=10;i++) { //aquí iría el i<=10
+			System.out.println(numero+"x"+i+"="+numero*i);
+			//aquí iría el i++
+		}
+	}
+	
+	/**
+	 * Imprime tantos asteriscos como indique longitud.
+	 * @param longitud
+	 */
+	public static void imprimirLinea(int longitud) {
+		System.out.println("Se imprime una línea de longitud "+longitud);
+		
 	}
 
 }
