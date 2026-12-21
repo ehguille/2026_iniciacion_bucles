@@ -16,6 +16,8 @@ public class Aplicacion {
 		System.out.println("4) Imprimir línea tipo*#@...");
 		System.out.println("5) Cuenta hasta atrás desde un número.");
 		System.out.println("6) Imprimir los números entre dos valores.");
+		System.out.println("7) Imprimir los números entre dos valores del mayor al menor.");
+		System.out.println("8) Imprimir el sumatorio de cero a un número.");
 		int opcion=s.nextInt();
 		switch(opcion) {
 		case 1:
@@ -50,6 +52,19 @@ public class Aplicacion {
 			System.out.println("Introduce el segundo valor:");
 			int hasta=s.nextInt();
 			Bucles.contarIntervalo(desde, hasta);
+			break;
+		case 7:
+			System.out.println("Introduce el número mayor.");
+			int mayor=s.nextInt();
+			System.out.println("Introduce el número menor.");
+			int menor=s.nextInt();
+			Bucles.contarIntervaloAlReves(mayor, menor);
+			break;
+		case 8:
+			System.out.println("Introduce el número");
+			int sumatorio=s.nextInt();
+			Bucles.generarSumatorio(sumatorio);
+			break;
 		default:
 			System.out.println("Opción incorrecta.");
 			System.out.println("Saliendo del programa...");

@@ -23,9 +23,13 @@ public class Bucles {
 	 * @param longitud
 	 */
 	public static void imprimirLinea(int longitud) {
-		System.out.println("Se imprime una línea de longitud "+longitud);
-		for(int i=0;i<longitud;i++) {
-			System.out.print("*");
+		if(longitud<=0)
+			System.err.println("La longitud debe ser positiva.");
+		else {
+			System.out.println("Se imprime una línea de longitud "+longitud);
+			for(int i=0;i<longitud;i++) {
+				System.out.print("*");
+			}	
 		}
 	}
 	
@@ -76,6 +80,22 @@ public class Bucles {
 		for(int i=desde+1;i<hasta;i++)
 			System.out.println(i);
 	}
+	
+	//7,3 --> 6,5,4
+	public static void contarIntervaloAlReves(int mayor, int menor) {
+		for(int i=mayor-1;i>menor;i--)
+			System.out.println(i);
+	}
+	
+	public static void generarSumatorio(int numero) {
+		int resultado=0;
+		for(int i=0;i<=numero;i++) {
+			System.out.println("resultado="+resultado+"; i="+i);
+			resultado=resultado+i;
+		}
+		System.out.println("resultado final="+resultado);
+	}
+	
 	
 
 }
