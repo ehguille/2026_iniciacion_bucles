@@ -49,13 +49,33 @@ public class Bucles {
 	 */
 	public static void imprimirOtroTipoDeLineaMas(int longitud) {
 		for(int i=0;i<longitud;i++) {
-			if(i%3==0)
-				System.out.println('*');
-			else if(i%3==1)
-				System.out.println("#");
-			else if(i%3==2)
-				System.out.println("@");
+			if(i%3==0) {
+				System.out.print('*');
+			}
+			else if(i%3==1) {
+				System.out.print("#");
+			}
+			else {//if(i%3==2) es prescindible, porque no hay otra opción.
+				System.out.print("@");
+			}
 		}
 	}
+
+	public static void contarHaciaAtras(int numero) {
+		for(int i=numero;i>0;i--) {
+			System.out.println(i);
+		}
+		//también valdría
+		//for(int i=0;i<numero;i++) {
+		//	System.out.println(numero-i);
+		//}
+	}
+
+	//3,7 --> 4,5,6
+	public static void contarIntervalo(int desde, int hasta) {
+		for(int i=desde+1;i<hasta;i++)
+			System.out.println(i);
+	}
+	
 
 }
