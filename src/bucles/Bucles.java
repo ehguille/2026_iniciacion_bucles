@@ -49,8 +49,12 @@ public class Bucles {
 	 */
 	public static void imprimirOtroTipoDeLineaMas(int longitud) {
 		for(int i=0;i<longitud;i++) {
-			//MAL
-
+			if(i%3==0)
+				System.out.println('*');
+			else if(i%3==1)
+				System.out.println("#");
+			else if(i%3==2)
+				System.out.println("@");
 		}
 	}
 
